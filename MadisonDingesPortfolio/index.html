@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madison Dinges Portfolio</title>
+<style>
+        *  {
+            box-sizing: border-box;
+        }
+        aside, article, section, header, footer, nav {
+            display:block;
+        }
+        html, body {
+            margin:0;
+            padding:0;
+        }
+        html {
+            background:rgb(218,213,192);
+        }
+        body {
+            width: 960px;
+            height: 1050px;
+            background: #ebecdc;
+            margin: 0 auto;
+            font: 100% Georgia,"Times New Roman", Times, serif;
+            padding-top: 150px;
+            padding-left: 40px;
+            padding-bottom: 80px;
+        }
+        header {
+            position: fixed;
+            top: 0; 
+            left: 50%; 
+            transform: translateX(-50%); 
+            width: 960px; 
+            height: 130px;
+            background-color: #b89c6e;
+            z-index: 1000; 
+            text-align: center; 
+        }
+        header h1 {
+            font: normal 2em Arial, Helvetica, sans-serif;
+            color: white;
+            text-align: center;
+            line-height: 4em;
+            text-transform: uppercase;
+            letter-spacing: .15em;
+            margin:15px 0;
+            line-height: 60px;
+        }
+        nav {
+            background-color: #807151;
+            width: 100%;
+            height: 50px;
+        }
+        nav ul {
+            list-style: none; 
+            display: flex;
+            justify-content: center; 
+            margin: 0; 
+            padding: 0; 
+        }
+        nav li {
+            margin: 0
+        }
+        nav a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+            font-weight: bold;
+        }      
+
+        nav a:hover {
+            background: #363008;
+            text-decoration: underline;
+        }
+        .col1 {
+            background-color: #e7e7cd;
+            height: 800px;
+            float: left; 
+            width: 600px; 
+            padding: 20px;
+        }
+        .col2 {
+            background-color:#cdbe8b;
+            height: auto;
+            padding: 20px;
+            width: 280px; 
+            margin-left: 630px; 
+            overflow: hidden;
+        }
+        .col2 a {
+            color: rgb(49, 33, 4);
+            text-decoration: underline;
+        }
+        h1,h2,h3 {
+            color: #0c0c01;
+        }
+        p {
+            color: #272727;
+            line-height: 1.7; 
+        }
+        figure {
+            text-align: center;
+        }
+            figcaption {
+                text-align: center;
+                font-style: italic;
+                color: gray;
+                margin-top: 8px;
+                font-size: 0.85em;
+            }
+        aside {
+            background-color: #eef8dd;
+            border-left: 5px solid #5f7464;
+            padding: 15px;
+            margin-top: 20px;
+        }   
+        img {
+            border: 4px solid #363008;
+            border-radius: 8px;
+        }
+        footer {
+            position: fixed;
+            display: flex;
+            bottom: 0; 
+            left: 50%; 
+            transform:translateX(-50%); 
+            width: 100%;
+            max-width: 960px; 
+            height: 30px;
+            background: rgb(54,48,11);
+            justify-content: space-between; 
+            padding: 0 2em;
+            align-items: center;
+            clear: both; 
+            z-index: 1000;
+        }
+        .footer-text {
+            display: flex; 
+            width: 100%;
+        }
+        .date {
+            margin-left: auto;
+        }
+        footer small {
+            color: white; 
+        }
+</style>
+</head>
+<body>
+    <header>
+        <h1>Madison Dinges' Portfolio</h1>
+        <nav>
+            <ul>
+            <li><a href="index.html" target="_blank">Home</a></li><br>
+            <li><a href="Work Experience.html"target="_blank">Work Experience</a></li><br>
+            <li><a href="Education.html"target="_blank">Education</a></li><br>
+            <li><a href="Skills.html" target="_blank">Relevant Skills</a></li>
+            </ul> 
+        </nav>
+    </header>
+        <section class="col1">
+            <h2>About Me</h2>
+                <figure>
+                    <img 
+                    src="Portrait Headshot.jpeg" 
+                    alt="Madison Dinges smiling warmly at the camera wearing a tan cable-knit sweater with black camisole underneath and gold hoop earrings, against a neutral blue-gray background. Her expression is friendly and approachable." 
+                    width="300" 
+                    height="300"><br>
+                    <figcaption>Photo of Madison Dinges</figcaption>
+                </figure>
+    <article>
+        <p>
+            My name is Madison Dinges and I am a senior at George Mason University majoring in <i>English</i> with a concentration in <i>Writing and Rhetoric</i> and a minor in <i>Professional and Technical Writing</i>. This portfolio website represents my academic work, leadership experience, and professional accomplishments. 
+        </p>
+        <p>
+            Throughout my time at George Mason, I have developed strong <em>writing, editing, and communication</em> skills through coursework, internships, and leadership opportunites. I enjoy creating engaging content and collaborating with others to produce meaningful work for the world. 
+        </p>
+        <p>
+            I have included samples of my technical and editorial writing, professional experience, resume, and volunteer work. My goal is to pursue a career in editorial technical documentation where I can continue to grow as a writer and editor. 
+        </p>
+    </article> 
+</section>
+    <section class="col2">
+    <h2>Quick Links</h2>
+    <div id="contact"><br>
+        <a href="./Madison Dinges Resume.pdf" target="_blank" rel="noopener noreferrer" class="button">Madison Dinges Resume</a>
+        </div>
+    <div id="contact"><br>
+        <a href="https://www.linkedin.com/in/madison-dinges/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="button"> Visit My LinkedIn</a>
+    </div><br>
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>I'd love to hear from you! Feel free to email me at: <a href="mailto:madisondinges@gmail.com">madisondinges@gmail.com,</a>
+        </div>or complete the contact form below. I will respond within <b>24 hours.</b> Thank you!
+    <div class="container">
+  <form target="_blank" action="https://formsubmit.co/dingesmadison@gmail.com" method="POST">
+    <div class="form-group">
+      <div class="form-row">
+        <div class="col">
+          <input type="text" name="name" class="form-control" placeholder="Name" required>
+        </div><br>
+        <div class="col">
+          <input type="email" name="email" class="form-control" placeholder="Email Address" required>
+        </div><br>
+      </div>
+    </div>
+    <div class="form-group">
+      <textarea placeholder="Your Message" class="form-control" name="message" rows="10" required></textarea>
+    </div>
+    <button type="submit" class="btn btn-lg btn-dark btn-block">Submit Form</button>
+  </form>
+</div>
+</section>
+<footer>
+    <small class= "footer-text">
+        &copy; All rights reserved. Created by Madison Dinges.
+        <span class="date">
+        Site last updated:
+        <time datetime="2026-07-24">July 24, 2026</time>
+        </span>
+    </small>
+</footer>
+</body>
+</html> 

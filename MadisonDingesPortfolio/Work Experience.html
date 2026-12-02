@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madison Dinges Portfolio</title>
+    <link rel="stylesheet" href="main.css">
+    <style>
+            body {
+                width: 95%; 
+                padding-top: 170px; 
+            }
+            header, footer {
+                width: 95%;
+            }
+            .experience-box {
+                width: 100%; 
+                padding: 1em;
+                height: auto;
+            .article-container {
+                flex-wrap: wrap; 
+            }
+            .article-card {
+                width: 100%; 
+                max-width: 320px; 
+                height: auto;
+            }
+            .container {
+                flex-direction: column;
+            }
+            aside, article {
+                width: 100%; 
+            }
+            nav ul {
+                flex-direction: column; 
+                text-align: center; 
+            }
+        }
+        #wrapper {
+            width: 90%; 
+            max-width: 960px; 
+            margin: 0 auto; 
+        }
+        * {
+            box-sizing: border-box;
+        }
+        html {
+            background:rgb(218, 213, 192)
+        }
+        body {
+            width: 90%;
+            max-width: 990px;
+            height: 2600x;
+            background: #ebecdc;
+            margin: 0 auto 2em;
+            font: 100% Georgia,"Times New Roman", Times, serif;
+            padding-top: 200px;
+        }
+        header {
+            position: fixed;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 990px;
+            height: 130px;
+            background-color: #b89c6e;
+            z-index: 1000;
+            text-align: center;
+        
+        }
+         header h1{
+                color: white;
+                font: normal 2em Arial, Helvetica, sans-serif;
+                text-transform: uppercase;
+                letter-spacing: .15em;
+                margin:10px;
+                height: 100px;
+                line-height: 100px;
+         }
+        nav {
+            background-color: #807151;
+            width: 100%;
+            height: 50px;
+            margin-top: 10px;
+        }
+         nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex; 
+            justify-content: center;
+         }
+        nav li {
+            margin:0;
+        }
+        nav a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+            font-family:Georgia, 'Times New Roman', Times, serif;
+            font-weight: bold;
+        }
+        nav a:hover {
+            background: #363008;
+            color: white;
+            text-decoration: underline;
+        }
+         h1,h2,h3 {
+            color: #353114;
+            font-family:Georgia, 'Times New Roman', Times, serif;
+         }
+        p {
+            color: #333;
+            font-size: 1em; 
+            line-height: 1.6em;
+            text-align: left;
+            letter-spacing: .02em;
+        }
+        article {
+            width: 100%; 
+            max-width: 960px;
+            margin-bottom: 2em;
+            padding: 1em;
+            border-bottom: 2px solid #c3c198;
+        }
+        section {
+            background-color: #e3f0e5;
+            padding: 2em;
+            margin: 1.5em auto;
+            border: 3px solid #98c39c;
+            width: 80%;
+        }
+        .experience-box {
+            background-color: #e8e2cb;
+            width: 100%;
+            max-width:800px;
+            min-height: 1890px;
+            height: auto;
+            margin: 1.5em auto;
+            padding: 2em;
+            border: 3px solid #3b360e;
+        }
+    .experience-box > article {
+        width: 100%; 
+        max-width: 960px;
+        margin-bottom: 2em;
+        padding: 1em; 
+        border-bottom: 2px solid black; 
+    }
+        .article-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: stretch;
+        }
+
+.article-card {
+    background-color: #e7e1c6;
+    border: 2px solid #3b360e;
+    width:320px;
+    min-height: 400px;
+    padding: 12px;
+    display:flex;
+    flex-direction: column;
+    text-align:center;
+}
+.article-card h4 {
+    color: #405548;
+}
+.article-image {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 10px;
+    border: 2px solid #3b360e;
+    border-radius: 6px;
+}
+.article-card a {
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: auto;
+}
+.article-card h4 {
+    font-size: 1.05em;
+    margin: 10px 0;
+}
+
+.article-card a:hover {
+    text-decoration: underline;
+}
+.article-container .article-card {
+    width: 320px;
+    margin: 0;
+    padding: 12px;
+    border: 2px solid #3b360e;
+}
+.photo-credit {
+    font-size: 0.75em;
+    text-align: center;
+    color: black;
+    margin: 0;
+    line-height: 1.2;
+    font-style: italic;
+}
+        img {
+            width: 90%; 
+            max-width: 300px;
+            height: auto;
+            display: block;
+            margin: 1em auto 0;
+            border: 4px solid #b0a98b;
+            border-radius: 8px;
+        }
+        figcaption {
+            text-align: center;
+            font-style: italic;
+            color: gray;
+            font-size: 0.85em;
+            }
+        footer {
+            position: fixed;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100%;
+            max-width: 990px;
+            height: 30px;
+            background: rgb(54, 48, 11);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            z-index: 1000;
+
+        }
+       .footer-text {
+            display: flex; 
+            width: 100%;
+            font-size: 10pt;
+        }
+        .date {
+            margin-left: auto;
+        }
+        footer small {
+            color: white;
+        }
+    </style>
+</head>
+<body>
+<header>
+  <h1>Work Experience</h1>
+  <nav>
+        <ul>
+            <li><a href="index.html"target="_blank">Home</a></li>
+             <li><a href="Work Experience.html"target="_blank">Work Experience</a></li>
+            <li><a href="Education.html"target="_blank">Education</a></li>
+            <li><a href="Skills.html"target="_blank">Relevant Skills</a></li>
+        </ul> 
+    </nav>
+</header>
+</section>
+<section class="experience-box">
+    <h2>Work Experience</h2>
+    <article>
+        <h3>W-Retail Associate</h3>
+        <p>
+            <i>Summit Services</i>  
+            <b>January 2026-Present</b>
+        </p>
+        <ul>
+            <li>Organize and stock McCormick and Wegmans spices</li>
+            <li>Perform inventory to ensure that all products are accounted for</li>
+            <li>Following planograms to ensure product is in the correct location</li>
+        </ul>
+
+        <h3>Editoral Research Intern</h3>
+        <p>
+            <i>ENSPIRE Magazine</i>
+            <b> September 2025-December 2025</b>
+        </p>
+        <ul>
+            <li>Published articles using WordPress application</li>
+            <li>Conducted interviews with clients for articles</li>
+            <li>Worked with a team to develop article and feature topics</li>
+        </ul>
+        <div class="article-container">
+                <article class="article-card">
+                    <img src="film.jpg" alt="image of a black and white clapboard used for filming scenes" class="article-image">
+                    <h4>Stephanie Garvin: Lights, Camera, Action!</h4>
+                    <p>Interview feature discussing the career journey of Stephanie Garvin, CEO and founder of Hollywood Expansion Corporation. This article explores Garvin's transition from finance and entrepreneurship into the entertainment industry while emphasizing perseverance and women's empowerment despite challenges.</p>
+                <a href="https://enspiremag.com/2025/12/stephanie-garvin-lights-camera-action/">Read Article -></a>
+                 <div class="photo-credit">
+                <p>
+                    Photo Credit:Photo by <a href="https://unsplash.com/@jdent?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Jason Dent</a> on <a href="https://unsplash.com/photos/a-black-and-white-photo-of-a-movie-projector-SnXIF8_2oPw?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a> 
+                </p>
+                </div>  
+                </article>    
+                <article class="article-card">
+                    <img src="books.jpg" alt="image of books placed in a heart format" class="article-image">
+                    <h4>Celebrating International Day of Education</h4>
+                    <p>
+                        A feature article discussing how education promotes opportunity and empowerment across communities. This piece discusses the importance of lifelong learning and accessible educational resources while representing education's role in creating lasting social change and expanding opportunities for future generations.
+                    </p>
+                    <a href="https://enspiremag.com/2026/01/celebrating-international-day-of-education/">Read Article-></a>
+                <div class="photo-credit">
+                    <p>
+                        Photo Credit: Photo by <a href="https://unsplash.com/@jaredd?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Jaredd Craig</a> on <a href="https://unsplash.com/photos/view-of-floating-open-book-from-stacked-books-in-library-HH4WBGNyltc?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+                    </p>
+                </div>
+            </div><br>
+        <h3>Dairy/Frozen Customer Service</h3>
+        <p>
+            <i>Wegmans</i>
+            <b> April 2021-September 2025</b>
+        </p>
+        <ul>
+            <li>Manage inventory and ordering processes</li>
+            <li>Use project management tools, such as Computer Assisted Ordering (CAO) to conduct inventory and ordering product</li>
+            <li>Strong verbal communication skills to perform managerial tasks and distribute tasks to other employees</li>
+        </ul>
+        <figure>
+        <img src="./Wegmans Photo.jpg" alt="Photo of Madison Dinges in maroon sweatshirt holding flowers and tiny palm stuffed animal." width="180" height="400"><br>
+            <figcaption>Last Day at Wegmans</figcaption>
+    </figure>
+    </article>
+    </section>
+<footer>
+    <small class= "footer-text">
+        &copy; All rights reserved. Created by Madison Dinges.
+        <span class="date">
+        Site last updated:
+        <time datetime="2026-07-24">July 24, 2026</time>
+        </span>
+    </small>
+</footer>
+</body>
+</html>
