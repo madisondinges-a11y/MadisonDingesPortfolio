@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madison Dinges Portfolio</title>
+<style>
+    * {
+        box-sizing: border-box;
+    }
+        aside, article, section, header, footer, nav {
+            display:block;
+        }
+        html {
+            background:rgb(218, 213, 192)
+        }
+        body {
+            width: 960px;
+            height: 1980px;
+            background: #ebecdc;
+            margin: 0 auto 2em;
+            font: 100% Georgia,"Times New Roman", Times, serif;
+            padding-top: 200px;
+        }
+        header {
+            position: fixed;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 960px;
+            height: 130px;
+            background-color: #b89c6e;
+            z-index: 1000;
+            text-align: center;
+        }
+        header h1{
+                color: white;
+                font: normal 2em Arial, Helvetica, sans-serif;
+                text-transform: uppercase;
+                letter-spacing: .15em;
+                margin:10px;
+                height: 100px;
+                line-height: 100px;
+        }
+        nav {
+            background-color: #807151;
+            width: 100%;
+            height: 50px;
+            margin-top: 10px;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex; 
+            justify-content: center;
+        }
+        nav li {
+            margin:0;
+        }
+        nav a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+            font-family:Georgia, 'Times New Roman', Times, serif;
+            font-weight: bold;
+        }
+        nav a:hover {
+            background: #363008;
+            color: white;
+            text-decoration: underline;
+        }
+        h1,h2 {
+            color: #120f02;
+        }
+        h3 {
+            color: #513715;
+        }
+        p {
+            color: #272727;
+            line-height: 1.7;
+        }
+        a {
+            color:#4d3915;
+        }   
+        a:hover {
+            color: #324536;
+            text-decoration: underline;
+        }
+        .col1 {
+            background-color: #e8e2cb;;
+            height: 430px;
+            float: left; 
+            width: 580px; 
+            padding: 20px;
+            margin-left: 20px;
+            border: 2px solid #3b360e;
+        }
+        .col2 {
+            background-color:#d7c99e;
+            padding: 10px;
+            width: 260px; 
+            margin-left: 660px;
+            height: 280px;
+            border: 2px solid #3b360e;
+        }
+        .col2 figure {
+            margin: 20px auto;
+            text-align: center;
+        }
+        .col2 img {
+            display: block;
+            margin: 0 auto;
+            width: 85%;
+            max-width: 260px;
+            height: auto;
+        }
+        aside {
+            clear: left;
+            padding: 20px;
+        }
+            figcaption {
+                text-align: center;
+                font-style: italic;
+                color: rgb(26, 11, 11);
+                margin-top: 8px;
+            }
+        figure {
+            box-shadow: #6c5a40;
+            margin: 20px 0;
+            text-align: center;
+        }
+        img {
+            width: 100%;
+            box-shadow: #544f34;
+            max-width: 230px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+            text-align: center;
+        }
+        figcaption {
+            text-align: center; 
+            font-size: 0.8em;
+            font-style: italic;
+            color: rgb(54, 3, 3); 
+            margin-top: 8px;
+        }
+.article-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: nowrap;
+    margin-top: 20px;
+}
+
+.article-card {
+    background-color: #e7e1c6;
+    border: 2px solid #3b360e;
+    width:220px;
+    height: 600px;
+    padding: 12px;
+    text-align:center;
+}
+
+.article-card h4 {
+    color: #3c361a;
+}
+.article-image {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+.article-card a {
+    font-weight: bold;
+    text-decoration: none;
+}
+.article-card h4 {
+    font-size: 1.05em;
+    margin: 10px o;
+}
+.article-card p {
+    font-size: 0.9em;
+    line-height: 1.5;
+}
+.article-card a:hover {
+    text-decoration: underline;
+}
+.photo-credit {
+    font-size: 0.75em;
+    color: black;
+    margin-top: 10px;
+    font-style: italic;
+}
+.experience-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+.experience-text {
+    flex: 1;
+}
+.experience-photo {
+    width: 260px;
+    text-align: center;
+    margin:0;
+}
+.experience-photo img {
+    width: 100%;
+    border: 2px solid #bcb99c;
+    height: auto;
+}
+
+footer {
+            position: fixed;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100%;
+            max-width:960px;
+            height: 40px;
+            background: rgb(54, 48, 11);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            z-index: 1000;
+
+        }
+       .footer-text {
+            display: flex; 
+            width: 100%;
+            font-size: 10pt;
+        }
+        .date {
+            margin-left: auto;
+        }
+        footer small {
+            color: white;
+        }
+    </style>
+</head>
+<body>
+<header>
+  <h1>Skills and Experience</h1>
+  <nav>
+            <ul>
+                <li><a href="index.html"target="_blank">Home</a></li>
+                <li><a href="Work Experience.html"target="_blank">Work Experience</a></li>
+                <li><a href="Education.html"target="_blank">Education</a></li>
+                <li><a href="Skills.html"target="_blank">Relevant Skills</a></li>
+            </ul> 
+        </nav>
+</header>
+ <main>
+        <section class="col1">
+            <h2>Skills</h2>
+        <ul>
+            <li>Teamwork</li>
+            <li>Organization</li>
+            <li>Multitasking</li>
+            <li>Customer Service</li>
+            <li>MS Office Suite</li>
+        </ul>
+        <h2>Achievements</h2>
+             <ul>
+                <li>Wegmans Scholarship Recipient</li>
+                <li>Kelly Leadership Scholarship Recipient</li>
+                <li>Fall 2024 Dean's List</li>
+                <li>Spring 2025 Dean's List</li>
+                <li>Fall 2025 Dean's List</li>
+                <li>Spring 2026 Dean's List</li>
+        </ul>
+        </section>
+        <section class="col2">
+            <figure>
+                        <img src="./volunteering photo.jpg" alt="Photo of Madison Dinges volunteering at a local community event" width="300" height="300"><br>
+                        <figcaption>Volunteering at a Sorority Mixer with Zeta Tau Alpha making women care packages for local women shelter.</figcaption>
+                    </figure>
+            </section>
+        <aside>
+<div class="experience-container">
+            <div class="experience-text">
+        <h2>Experience</h2>
+                <h3><strong>Membership Vice President</strong> of Gamma Phi Beta Sorority</h3>
+                    <ul>
+                        <li>Worked in committees to organize events.</li>
+                        <li>Conflict resolution to ensure that all members are treated equally.</li>
+                        <li>Attended meetings with International Headquarters to discuss the status of our chapter.</li>
+                        <li>Time management and deadline coordination for the important documents needed to be <br>filled out for recruitment and member retention to International Headquarters.</li>
+                        <li>Used target messages and audience engagement strategies to communicate with hundreds<br> of interested members.</li>
+                        <li>Analyzed recruitment trends and engagement data with International Headquarters<br>to refine recruitment strategies.</li>
+                    </ul>
+                </div>
+                <figure class="experience-photo">
+                    <figure>
+                        <img src="./mvp with bids.jpg" alt="Photo of Madison Dinges as Membership Vice President" width="300" height="300"><br>
+                        <figcaption>Madison Dinges as Membership Vice President</figcaption>
+                    </figure>
+                </figure>
+            </div>
+                <h3>Staff Writer for HerCampus</h3>
+                    <p>As a <strong>Staff Writer</strong> for <em>HerCampus at George Mason University</em> I wrote and edited articles covering student life, wellness, and overall campus culture that reflected women empowerment. Having this position has allowed me to strengthen my research and editing abilites to provide for audience engagement and meeting strict deadlines while balancing coursework.</strong></p>
+        <h3>HerCampus Articles</h3>
+            <div class="article-container">
+                <article class="article-card">
+                    <img src="daisy flower.jpg" alt="image of a flower with white petals and yellow center" class="article-image">
+                    <h4>The Era of Reinventing Yourself Every Semester</h4>
+                    <p>This article focuses on the pressures college students face in reinveting yourself in college and the influence social media has on self-growth. The article encourages students to embrace their own self-accepted authenticity rather than striving to meet the perfection found on social media.</p>
+                <a href="https://www.hercampus.com/school/george-mason-university/the-era-of-reinventing-yourself-every-semester/">Read Article -></a>
+                <article class="photo-credit">
+                <p class="photo credit">
+                    Photo Credit: Photo by <a href="https://unsplash.com/@aarngiri?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">AARN GIRI</a> on <a href="https://unsplash.com/photos/white-daisy-in-bloom-during-daytime-3tYZjGSBwbk?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+                </p>
+                </article>   
+                </article>   
+                <article class="article-card">
+                    <img src="pink flower .jpg" alt="image of a flower with pink petals and green leaves" class="article-image">
+                    <h4>No Is Not Negative</h4>
+                    <p>A personal reflection on learning to set personal boundaries and prioritizing self-respect over pleasing others. Through friendship, work, and college experiences, this article encourages readers to gain the courage and power to say "no".</p>
+                    <a href="https://www.hercampus.com/school/george-mason-university/no-is-not-negative/">Read Article-></a>
+                     <article class="photo-credit">
+                    <p>
+                      Photo Credit: Photo by <a href="https://unsplash.com/@olia?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Olia Gozha</a> on <a href="https://unsplash.com/photos/photo-of-pink-petaled-flowers-9A_peGrSbZc?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>  
+                    </p>
+                </article>
+                </article>
+            </article>
+                <article class="article-card">
+                    <img src="white flower.jpg" alt="image of flowers with white petals and yellow center" class="article-image">
+                    <h4>Is That Girl Culture Actually Toxic?</h4>
+                    <p>This article examines the influence the aesthetic "That Girl" has on mental health and self-image. Through examining the culture, I discuss how social media trends can inspire and place pressure on young women.</p>
+                    <a href="https://www.hercampus.com/school/george-mason-university/ison-that-girl-culture-actually-toxic/">Read Article-></a><br>
+                    <article class="photo-credit">
+                    <p>
+                     Photo Credit: Photo by <a href="https://unsplash.com/@babybluecat?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Jei Lee</a> on <a href="https://unsplash.com/photos/white-cherry-blossom-in-close-up-photography-yRXuXvy4sQ4?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>   
+                    </p>
+                </article>
+                </article>
+            </div>
+</aside>
+        </main>
+    <footer>
+    <small class= "footer-text">
+        &copy; All rights reserved. Created by Madison Dinges.
+        <span class="date">
+        Site last updated:
+        <time datetime="2026-07-23">July 23, 2026</time>
+        </span>
+    </small>
+</footer>
+</body>
+</html>
